@@ -1,0 +1,9 @@
+CONTAINER ID   IMAGE          COMMAND                  CREATED              STATUS                          PORTS     NAMES
+f442365c5df3   celsius-app    "python celtofen.py"     About a minute ago   Exited (0) 34 seconds ago                 celsius2
+29c444fbdde8   celsius-app    "python celtofen.py"     2 minutes ago        Exited (0) About a minute ago             celsius
+d850fb30b647   d0726306f6ad   "python main.py"         3 minutes ago        Exited (2) 3 minutes ago                  celsius1
+6bf7e6ad1a11   node           "docker-entrypoint.s…"   13 days ago          Exited (0) 13 days ago                    focused_chaum
+ca383d88f051   alpine         "echo 'Linux alpine …"   2 weeks ago          Exited (0) 2 weeks ago                    ALPINE_ENV2
+2148faefdfba   alpine         "/bin/sh"                2 weeks ago          Exited (137) 13 days ago                  ALPINE_ENVI
+f69ca6f920a3   hello-world    "/hello"                 2 weeks ago          Exited (0) 2 weeks ago                    hungry_mccarthy
+b2e423a57065   hello-world    "/hello"                 2 weeks ago          Exited (0) 2 weeks ago                    reverent_mahavira

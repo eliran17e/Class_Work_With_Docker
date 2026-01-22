@@ -1,0 +1,1000 @@
+  371  build
+  372  make
+  373  ./Chess
+  374  make
+  375  ./Chess
+  376  make
+  377  ./Chess
+  378  make
+  379  ./Chess
+  380  make
+  381  ./Chess
+  382  make
+  383  ./Chess
+  384  make
+  385  ./Chess
+  386  make
+  387  ./Chess
+  388  make
+  389  ./Chess
+  390  make
+  391  ./Chess
+  392  make
+  393  ./Chess
+  394  make
+  395  ./Chess
+  396  make
+  397  ./Chess
+  398  make
+  399  ./Chess
+  400  make
+  401  ./Chess
+  402  make
+  403  ./Chess
+  404  make
+  405  ./Chess
+  406  make
+  407  ./Chess
+  408  make
+  409  ./Chess
+  410  make
+  411  ./Chess
+  412  make
+  413  ./Chess
+  414  make
+  415  ./Chess
+  416  make
+  417  ./Chess
+  418  make
+  419  ./Chess
+  420  make
+  421  ./Chess
+  422  make
+  423  ./Chess
+  424  make
+  425  ./Chess
+  426  make
+  427  ./Chess
+  428  cd ..
+  429  ls
+  430  git branch
+  431  git add README.txt
+  432  cd src
+  433  ls
+  434  git add Bishop.cpp
+  435  git add King.cpp
+  436  git add Pawn.cpp
+  437  git add Queen.cpp
+  438  git add main.cpp
+  439  git add Board.cpp
+  440  git add Chess.cpp
+  441  git add Knight.cpp
+  442  git add Piece.cpp
+  443  git add Rook.cpp
+  444  cd ..
+  445  cd include/
+  446  ls
+  447  git add Bishop.h
+  448  git add King.h
+  449  git add MyExceptions.h
+  450  git add Piece.h
+  451  git add Queen.h
+  452  git add Board.h
+  453  git add Chess.h
+  454  git add Knight.h
+  455  git add Pawn.h
+  456  git add PriorityQueue.h
+  457  git add Rook.h
+  458  git add CMakeLists.txt
+  459  cd ..
+  460  ls
+  461  git add CMakeLists.txt
+  462  cd src
+  463  ls
+  464  git add CmakeLists.txt
+  465  git commit -m " Part 2 of the homework been completed"
+  466  git push
+  467  git push --set-upstream origin feat/solution2
+  468  git clone https://github.com/Scaleup-Excellenteam/web-class-exercise-eliran17e
+  469  ls
+  470  git web-class-exercise-eliran17e/
+  471  git branch
+  472  cd web-class-exercise-eliran17e/
+  473  git branch
+  474  git checkout -b feat/Solution
+  475  cd ..
+  476  ls
+  477  git clone https://github.com/eliran17e/meal-helper.git
+  478  ls
+  479  cd meal-helper/
+  480  ls
+  481  cd ..
+  482  cd FinalProject_ExcellentTeam/
+  483  ls
+  484  cd ongoing-exercise-eliran17e/
+  485  ls
+  486  git branch
+  487  git checkout -b part-2
+  488  git branch
+  489  cd ..
+  490  python explainer/explainer.py
+  491  python3 explainer/explainer.py
+  492  pip install pptx
+  493  install --help
+  494  git branch
+  495  ls
+  496  git add client
+  497  git commit -m "Client file been added"
+  498  git add explainer
+  499  git commit -m "Explainer file been modified"
+  500  git add demo_presentation.pptx 
+  501  git commit -m "demo presentation just to run the test"
+  502  git add api
+  503  git commit -m "api server been added"
+  504  git add shared
+  505  ls
+  506  git add log.py
+  507  git commit -m "log file been added"
+  508  git add tests_file.py 
+  509  git commit -m "test file been modified"
+  510  git push
+  511  git push --set-upstream origin part-2
+  512  git clone https://github.com/eliran17e/PokemonInformation.git
+  513  git add .
+  514  ls
+  515  cd PokemonInformation/
+  516  git add .
+  517  git commit -m "Pokemon site uploaded"
+  518  git push
+  519  git clone https://github.com/Scaleup-Excellenteam/myfs-eliran17e
+  520  echo "# myfs-eliran17e" >> README.md
+  521  git init
+  522  git branch
+  523  git add README.md
+  524  git commit -m "first commit"
+  525  git branch -M main
+  526  git remote add origin https://github.com/Scaleup-Excellenteam/myfs-eliran17e.git
+  527  git push -u origin main
+  528  git branch
+  529  git checkout -b myVsP1
+  530  cd ..
+  531  ls
+  532  git clone https://github.com/TswusayonaTsamsiyu/sql-to-orm.git
+  533  ls
+  534  cd sql-to-orm/
+  535  git checkout -b MySolution
+  536  cd ..
+  537  ls
+  538  cd linuxHomeWork3
+  539  ls
+  540  cd myfs-eliran17e/
+  541  ls
+  542  cd fs
+  543  ls
+  544  mkdir build
+  545  cd build
+  546  cd ..
+  547  ls
+  548  cd myfs-eliran17e/
+  549  ls
+  550  cd fs
+  551  ls
+  552  cd build
+  553  cmake ..
+  554  make
+  555  ls
+  556  ./linuxHomeWork3
+  557  ./linuxHomeWork3 file1.txt
+  558  make
+  559  ls
+  560  ./linuxHomeWork3 hello
+  561  make
+  562  ./linuxHomeWork3 hello
+  563  make
+  564  ./linuxHomeWork3 hello1
+  565  cd ..
+  566  git branch
+  567  cd ..
+  568  git branch
+  569  ls
+  570  cd fs
+  571  ls
+  572  cd ..
+  573  ls
+  574  git branch
+  575  cd myfs-eliran17e/
+  576  git branch
+  577  cd ..
+  578  git add cmake-build-debug/
+  579  git commit -m "cmake uploaded"
+  580  git add README.md 
+  581  git commit -m 
+  582  git commit -m "."
+  583  git add myfs-eliran17e/
+  584  rm -rf myfs-eliran17e/.git
+  585  git add myfs-eliran17e/
+  586  git commit -m "Added myfs-eliran17e directory"
+  587  git push
+  588  git push --set-upstream origin myVsP1
+  589  sudo apt update
+  590  sudo apt install sqlite3 python3 python3-pip
+  591  mkdir sql-git
+  592  cd sql-git/
+  593  python3 git_cli.py init
+  594  ls
+  595  echo "print('hello')" > test.py
+  596  python3 git_cli.py init
+  597  python3 git_cli.py add test.py
+  598  sqlite3 .git/sql_git.db "SELECT * FROM staged_files;"
+  599  echo "print('hello')" > a.py
+  600  python3 git_cli.py init
+  601  python3 git_cli.py add a.py
+  602  python3 git_cli.py commit "First commit"
+  603  sqlite3 .git/sql_git.db "SELECT * FROM code_lines;"
+  604  python3 git_cli.py branch main
+  605  sqlite3 .git/sql_git.db "SELECT * FROM branches;"
+  606  echo "print('v1')" > test.py
+  607  python3 git_cli.py add test.py
+  608  python3 git_cli.py commit "v1"
+  609  echo "print('v2')" > test.py
+  610  python3 git_cli.py add test.py
+  611  python3 git_cli.py commit "v2"
+  612  python3 git_cli.py branch dev
+  613  python3 git_cli.py checkout 1
+  614  rm -rf .git
+  615  python3 git_cli.py init
+  616  echo "print('v1')" > test.py
+  617  python3 git_cli.py add test.py
+  618  python3 git_cli.py commit "v1"
+  619  echo "print('v2')" > test.py
+  620  python3 git_cli.py add test.py
+  621  python3 git_cli.py commit "v2"
+  622  python3 git_cli.py branch dev
+  623  python3 git_cli.py checkout 1
+  624  cat test.py
+  625  python3 git_cli.py checkout dev
+  626  cat test.py
+  627  python3 git_cli.py blame 2 test.py
+  628  cat test.py_blame.csv
+  629  mkdir tests
+  630  touch tests/test_git_cli.py
+  631  python3 -m unittest discover tests
+  632  git clone https://github.com/excellenteam-scaleup/flask.git
+  633  ;s
+  634  ls
+  635  cd flask
+  636  git checkout -b "class2"
+  637  git clone https://github.com/Scaleup-Excellenteam/sql-exercise-git-cli-eliran17e
+  638  echo "# sql-exercise-git-cli-eliran17e" >> README.md
+  639  ls
+  640  cd sql-exercise-git-cli-eliran17e/
+  641  echo "# sql-exercise-git-cli-eliran17e" >> README.md
+  642  git init
+  643  git add README.md
+  644  git commit -m "first commit"
+  645  git branch -M main
+  646  git remote add origin https://github.com/Scaleup-Excellenteam/sql-exercise-git-cli-eliran17e.git
+  647  git push -u origin main
+  648  git checkout -b homework/solution
+  649  git branch
+  650  ls
+  651  cd chess-ex1-eliran17e-main/
+  652  git branch
+  653  ls
+  654  cd Chess/
+  655  ls
+  656  git branch
+  657  git checkout -b part-3
+  658  ls
+  659  git branch
+  660  git add client
+  661  git add api
+  662  git add db
+  663  git commit -m "changes been made to client api and database has been made to store information"
+  664  git add explainer
+  665  git commit -m "changes been made to explainer"
+  666  git push
+  667  git push --set-upstream origin part-3
+  668  git add .
+  669  git push
+  670  git branch
+  671  git checkout -b Plus10
+  672  git add index.html
+  673  git add index.js
+  674  ls
+  675  gead add README.md
+  676  git add README.md
+  677  git commit -m "upload"
+  678  git push
+  679  git push --set-upstream origin Plus10
+  680  npm --version
+  681  npm
+  682  git checkout -b feat/solution3
+  683  git branch
+  684  ls
+  685  cd Chess
+  686  ls
+  687  cd build
+  688  make
+  689  camke ..
+  690  cmake ..
+  691  make
+  692  ./Chess
+  693  cd ..
+  694  ls
+  695  git branch
+  696  git add README.txt 
+  697  git commit "readme been modified"
+  698  git commit -m "readme been modified"
+  699  git add build
+  700  git add src
+  701  git add include
+  702  git commit -m "Threads been added and the usage of the program been changed"
+  703  git push
+  704  git push --set-upstream origin feat/solution3
+  705  ls
+  706  cd build
+  707  cmake ..
+  708  make
+  709  ./Chess
+  710  cd ..
+  711  ls
+  712  git branch
+  713  git checkout -b feat/solution4
+  714  ls
+  715  git add include
+  716  git commit -m "header files been adjusted and a new exception class alongside aiengine and gamerunner"
+  717  git add build
+  718  git add README.txt 
+  719  git commit -m "readme.txt been adjusted"
+  720  git add CMakeLists.txt 
+  721  git add cmake-build-debug/
+  722  cd src
+  723  ls
+  724  git add AIEngine.cpp 
+  725  git commit -m "AIEngine been implemeted for a evaluating AI moves"
+  726  ls
+  727  git add Board.cpp 
+  728  git commit -m "Board class been adjusted castle,draw,checkmate all added functions been fixed"
+  729  git add Chess.cpp 
+  730  git commit -m "gui class been adjusted to support my recent changes"
+  731  git add King.cpp Pawn.cpp Queen.cpp Bishop.cpp Knight.cpp Piece.cpp Rook.cpp 
+  732  git commit -m "minor changes in the pieces "
+  733  git add main.cpp 
+  734  git commit -m "main been cleaned only used to interact with the user at for mode type"
+  735  git add GameRunner.cpp 
+  736  git commit -m "new gamerunner class been added to run the game with the different modes I provided
+  737  "
+  738  cd ..
+  739  ls
+  740  git push
+  741  git push --set-upstream origin feat/solution4
+  742  ls
+  743  cd excellentTeam/
+  744  ls
+  745  mkdir Google
+  746  ls
+  747  cd Google/
+  748  git clone https://github.com/Scaleup-Excellenteam/google-google-team-3/tree/main
+  749  git clone https://github.com/Scaleup-Excellenteam/google-google-team-3.git
+  750  ls
+  751  cd google-google-team-3/
+  752  git checkout -b eliran
+  753  ls
+  754  cd excellentTeam/
+  755  ls
+  756  cd Google/
+  757  ls
+  758  cd goo
+  759  cd google-google-team-3/
+  760  ls
+  761  git add ac_engine.py 
+  762  git add json_init.py 
+  763  git add config.py 
+  764  git commit -m "POC ready"
+  765  git push
+  766  git push --set-upstream origin eliran
+  767  git add config.py
+  768  git add ac_engine.py 
+  769  git add sentences.gz 
+  770  git commit -m "Final version"
+  771  git push
+  772  ls
+  773  cd ..
+  774  ls
+  775  cd Users/
+  776  ls
+  777  cd User/
+  778  ls
+  779  mkdir Nvidia_Project
+  780  cd Nvidia_Project/
+  781  git clone https://github.com/Scaleup-Excellenteam/nvidia-orchestrator.git
+  782  wsl
+  783  ubunto -v
+  784  wsl --update
+  785  sudo apt install wsl
+  786  cat /etc/os-release
+  787  mkdir LINUX_COURSE
+  788  cd LINUX_COURSE/
+  789  mkdir HW_01_Intro
+  790  cd HW_01_Intro/
+  791  lsb_release -a
+  792  cd ..
+  793  lsb_release -a > VERSIONS.txt
+  794  echo "eliran17e" > GITHUB_ELIRAN_ELISHA
+  795  ls
+  796  mv GITHUB_ELIRAN_ELISHA HW_01_Into
+  797  mv VERSIONS.txt HW_01_Intro
+  798  ls -R
+  799  history
+  800  sudo apt update && sudo apt upgrade -y
+  801  ls
+  802  mkdir 01_Commands
+  803  cd 01_Commands/
+  804  mkdir -p C/C1
+  805  mv C 01_Commands
+  806  ls
+  807  mkdir C/C1
+  808  mkdir -p C/C1
+  809  mkdir C/C2
+  810  cd C/C2
+  811  cd ..
+  812  mkdir -p Website/{static/{css,js},views/{html,images}
+  813  ls
+  814  cd Website/
+  815  ls
+  816  mkdir -p Website/{static/{css,js},views/{html,images}}
+  817  ls
+  818  cd Website/
+  819  ls
+  820  cat > data.log 
+  821  whoami
+  822  cd ../..
+  823  mkdir ClassWork_BuildFile
+  824  cd ClassWork_BuildFile/
+  825  echo "UserName:$(whoami)" > data.log
+  826  cat data.log
+  827  date
+  828  echo "Date: $(date)" >> data.log
+  829  cat data.log
+  830  uname a
+  831  uname -a
+  832  echo "Version: $(uname -a)" >> data.log
+  833  cat data.log
+  834  echo "Directory: $(pwd)" >> data.log
+  835  cat data.log
+  836  history
+  837  ls -a /~
+  838  ls -R ../
+  839  echo "list files $(ls -R ../) >> data.log
+  840  history
+  841  ~
+  842  cd ~
+  843  ls
+  844  mkdir projects
+  845  cd projects/
+  846  git clone https://github.com/eliran17e/recallifty.git
+  847  cd recallifty/
+  848  git branch
+  849  git branch -v
+  850  git fetch origin
+  851  git branch -a
+  852  git checkout -b expand_project origin/expand_project
+  853  git pull
+  854  cd client
+  855  npm run dev
+  856  npm install
+  857  npm run dev
+  858  pwd
+  859  rm -rf node_modules package-lock.json
+  860  node -v
+  861  sudo apt install nodejs
+  862  node -v
+  863  sudo apt install nodejs
+  864  sudo apt update
+  865  sudo apt install nodejs npm -y
+  866  sudo apt clean
+  867  sudo apt update --fix-missing
+  868  sudo sed -i 's|http://archive.ubuntu.com/ubuntu/|http://mirror.ufs.ac.za/ubuntu/|g' /etc/apt/sources.list
+  869  sudo apt update
+  870  sudo apt install curl -y
+  871  curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash
+  872  source ~/.bashrc
+  873  nvm install 22
+  874  node -v
+  875  npm -v
+  876  cd ~/projects/recallifty/client
+  877  rm -rf node_modules package-lock.json
+  878  npm install
+  879  npm run dev
+  880  cd server
+  881  source .venv/bin/activate
+  882  nano .env
+  883  uvicorn app.main:app --reload
+  884  history
+  885  apt search figlet
+  886  sudo apt show
+  887  sudo apt show figlet
+  888  apt update && apt upgrade -y
+  889  sudo apt update && sudo apt upgrade -y
+  890  apt install figlet
+  891  sudo apt install figlet
+  892  which figlet
+  893  figlet TEL-HAI
+  894  sudo apt install nnn
+  895  nnn -help
+  896  sudo apt install cmatrix
+  897  cmatrix -h
+  898  cmatrix
+  899  cmatrix -C
+  900  cmatrix -B
+  901  sudo apt install fortune
+  902  sudo apt install cowsay
+  903  cowsay
+  904  cowsay -h
+  905  cowsay hello
+  906  fortune
+  907  cowsay | cat fortune
+  908  cowsay fortune
+  909  cowsaw | fortune
+  910  cowsay $(fortune)
+  911  sudo apt install neofetch
+  912  neofetch
+  913  node -v
+  914  npm -v
+  915  cd ..
+  916  mkdir NodejsAPP
+  917  cd NodejsAPP/
+  918  cd ...
+  919  cd ..
+  920  mkdir hw_2
+  921  touch installs.log
+  922  echo "-------about installng htop.." > installs.log
+  923  cat installs.log
+  924  apt update repository
+  925  sude apt update repository
+  926  echo "--------- updating Repo..." >> installs.log
+  927  echo "---htop installing details: " >> installs.log
+  928  htop -v
+  929  echo "$(date): --htop installing details--" >> installs.log
+  930  apt show htop >> installs.log 2>&1
+  931  echo "$(date): --Installing htop..." >> installs.log
+  932  sudo apt install -y htop >> installs.log 2>&1
+  933  htop_path=$(which htop)
+  934  echo "$(date): --htop installed directory: $(dirname $htop_path)" >> installs.log
+  935  htop_path=$(which htop)
+  936  echo "$(date): --htop installed directory: $(dirname "$htop_path")" >> installs.log
+  937  cat installs.log
+  938  echo "$(date): --Running htop..." >> installs.log
+  939  htop
+  940  sudo apt install htop
+  941  htop
+  942  echo "$(date): --Checking htop status..." >> installs.log
+  943  echo "$(date): --Installing aha package..." >> installs.log
+  944  sudo apt install -y aha >> installs.log 2>&1
+  945  echo "$(date): --Saving htop output as HTML..." >> installs.log
+  946  sudo apt install -y aha
+  947  htop -C | aha > htop.html
+  948  htop -b | aha > htop.html
+  949  htop -h
+  950  htop --max-iterations=1 | aha > htop.html
+  951  history
+  952  wget http://localhost:3000/
+  953  wget -h
+  954  curl http://localhost:3000/
+  955  curl -h
+  956  curl http://localhost:3000/ >> loginstall.txt
+  957  node index.js
+  958  npm init -y
+  959  npm install express
+  960  node index.js
+  961  chmod +x script1.sh
+  962  ls -l
+  963  ./script1.sh 
+  964  ./script1.sh
+  965  ./script1.sh 
+  966  touch script2.sh
+  967  chmod +x script2.sh
+  968  ./script2.sh hey
+  969  cd ..
+  970  ls
+  971  mkdir Bash
+  972  cd Bash
+  973  cd ..
+  974  mv Bash 03_Bash
+  975  cd 03_Bash/
+  976  touch script1.sh
+  977  code .
+  978  sudo apt-get update
+  979  sudo apt-get install imagemagick wget
+  980  chmod +x reveal_effect.sh
+  981  ./reveal_effect.sh -f nicky.jpg -o high_quality.gif -n 20 -q 1
+  982  ./reveal_effect.sh -f nicky.jpg -o high_quality.gif -n 20 -q 1 -u gaga.ww
+  983  ./reveal_effect.sh -f nicky.jpg -o high_quality.gif -n 20 -q 1
+  984  chmod +x campaign_runner.sh
+  985  ./campaign_runner.sh     -c campaign.csv     -o results
+  986  ./campaign_runner.sh -c campaign.csv
+  987  ./reveal_effect.sh -u https://picsum.photos/800/600 -q 5 -n 15 -o output.gif -s
+  988  ./campaign_runner.sh -c campaign.csv -o results
+  989  ./reveal_effect.sh -u https://picsum.photos/800/600 -q 5 -n 15 -o output.gif -s
+  990  ./reveal_effect.sh -u https://loremflickr.com/800/600/city -q 5 -n 15 -o output.gif -s
+  991  ./campaign_runner.sh -c campaign.csv -o results
+  992  ./campaign_runner.sh -c campaign.csv 
+  993  ./campaign_runner.sh -c campaign.csv 
+  994  clear
+  995  ./reveal_effect.sh -u "https://loremflickr.com/800/600/city" -o output/city_basic.gif
+  996  ./reveal_effect.sh -u "https://loremflickr.com/800/600/city" -o output/city_basic.gif
+  997  clear
+  998  history -2
+  999  history -w
+ 1000  cd ..
+ 1001  ls
+ 1002  mkdir 04_BashDemos
+ 1003  cd 04_BashDemos/
+ 1004  code .
+ 1005  chmod +x script_1.sh
+ 1006  ./script_1.sh
+ 1007  chmod +x script_2.sh
+ 1008  ./script_3.sh -a 15 -n Eliran
+ 1009  chmod +x script_3.sh
+ 1010  ./script_3.sh -a 15 -n Eliran
+ 1011  cd ..
+ 1012  ls
+ 1013  cd 04_BashDemos/
+ 1014  .script_4.sh ../03_Bash/TEST_OUTPUT/
+ 1015  ./script_4.sh ../03_Bash/TEST_OUTPUT/
+ 1016  chmod _x script_4.sh
+ 1017  chmod +x script_4.sh
+ 1018  ./script_4.sh ../03_Bash/TEST_OUTPUT/
+ 1019  cd ..
+ 1020  ls
+ 1021  cd 03_Bash/
+ 1022  ls
+ 1023  cd ..
+ 1024  cd 04_BashDemos/
+ 1025  ./script_4.sh ../03_Bash/hey/
+ 1026  mv a.txt b.txt c.txt Data
+ 1027  ./script.sh Data/ egz lolol
+ 1028  ./script5.sh Data/ egz lolol
+ 1029  ls
+ 1030  ./script_5.sh Data/ egz lolol
+ 1031  chmod +x script_5.sh
+ 1032  ./script_5.sh Data/ egz lolol
+ 1033  ./script_5.sh Data/ v lolol
+ 1034  ls
+ 1035  cd Data
+ 1036  mv script_6.sh ../
+ 1037  git --version
+ 1038  history
+ 1039  ./script_5.sh Data/ v lolol
+ 1040  cd ..
+ 1041  ./script_5.sh Data/ v lolol
+ 1042  cd ..
+ 1043  mkdir Homework_3
+ 1044  cd Homework_3/
+ 1045  code .
+ 1046  sudo apt-get update
+ 1047  sudo apt-get install imagemagick wget
+ 1048  chmod +x reveal_effect.sh
+ 1049  ./reveal_effect.sh -f nicky.jpg -o high_quality.gif -n 20 -q 1
+ 1050  ./reveal_effect.sh -f nicky.jpg -o high_quality.gif -n 20 -q 1 -u gaga.ww
+ 1051  ./reveal_effect.sh -f nicky.jpg -o high_quality.gif -n 20 -q 1
+ 1052  chmod +x campaign_runner.sh
+ 1053  ./campaign_runner.sh     -c campaign.csv     -o results
+ 1054  ./campaign_runner.sh -c campaign.csv
+ 1055  ./reveal_effect.sh -u https://picsum.photos/800/600 -q 5 -n 15 -o output.gif -s
+ 1056  ./campaign_runner.sh -c campaign.csv -o results
+ 1057  ./reveal_effect.sh -u https://picsum.photos/800/600 -q 5 -n 15 -o output.gif -s
+ 1058  ./reveal_effect.sh -u https://loremflickr.com/800/600/city -q 5 -n 15 -o output.gif -s
+ 1059  ./campaign_runner.sh -c campaign.csv -o results
+ 1060  ./campaign_runner.sh -c campaign.csv 
+ 1061  ./campaign_runner.sh -c campaign.csv 
+ 1062  clear
+ 1063  ./reveal_effect.sh -u "https://loremflickr.com/800/600/city" -o output/city_basic.gif
+ 1064  ./reveal_effect.sh -u "https://loremflickr.com/800/600/city" -o output/city_basic.gif
+ 1065  clear
+ 1066  history -2
+ 1067  history -w
+ 1068  ./reveal_effect.sh -u "https://loremflickr.com/800/600/city" -q 5 -n 6 -o output/city_lowq.gif -s
+ 1069  ./reveal_effect.sh -u "https://loremflickr.com/800/600/city" -q 20 -n 15 -o output/city_q20_f15.gif
+ 1070  ./reveal_effect.sh -u "https://loremflickr.com/800/600/city" -q 50 -n 25 -o results/gif_city_50start.gif
+ 1071  ./reveal_effect.sh -u "https://loremflickr.com/800/600/city" -q 50 -n 25 -o output/gif_city_50start.gif
+ 1072  ./reveal_effect.sh -u "https://loremflickr.com/800/600/city" -q 20 -n 15 -o output/city_q20_f15.gif
+ 1073  ./reveal_effect.sh -u "https://loremflickr.com/800/600/city" -q 5 -n 6 -o output/city_lowq.gif -s
+ 1074  ./campaign_runner.sh -c campaign.csv 
+ 1075  ls
+ 1076  cd projects/
+ 1077  ls
+ 1078  npm install
+ 1079  ls
+ 1080  python3 --version
+ 1081  which python
+ 1082  mkdr 05_Apps
+ 1083  mkidr 05_Apps
+ 1084  mkdir 05_Apps
+ 1085  cd 05_Apps/
+ 1086  sudo apt upgrade python3
+ 1087  sudo apt install -y build-essential curl git     libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev     libncursesw5-dev libgdbm-dev libnss3-dev liblzma-dev     libffi-dev tk-dev libgdbm-compat-dev
+ 1088  sudo apt update && sudo apt upgrade -y
+ 1089  curl https://pyenv.run | bash
+ 1090  pyenv install 3.11.9
+ 1091  pyenv install --list
+ 1092  pyenv --version
+ 1093  ls
+ 1094  cd LINUX_COURSE/
+ 1095  ls
+ 1096  cd 05_Apps/
+ 1097  code .
+ 1098  export PATH="$HOME/.pyenv/bin:$PATH"
+ 1099  eval "$(pyenv init -)"
+ 1100  eval "$(pyenv virtualenv-init -)"
+ 1101  source ~/.bashrc
+ 1102  pyenv --version
+ 1103  pyenv install 3.12.2
+ 1104  mkdir pythonApps | cd pythonApps
+ 1105  mkdir pythonApps  cd pythonApps
+ 1106  mkdir pythonApps
+ 1107  ls
+ 1108  cd pythonApps/
+ 1109  pyenv local 3.11.9
+ 1110  pyenv local 3.12.2
+ 1111  pyenv install 3.12.3
+ 1112  pyenv local 3.12.3
+ 1113  python -m venv app1_3_11_9
+ 1114  pyenv install 3.12.3
+ 1115  pyenv global 3.12.2
+ 1116  pyenv global 3.12.3
+ 1117  sudo apt update
+ 1118  sudo apt install -y   build-essential   curl git   zlib1g-dev   libssl-dev   libbz2-dev   libreadline-dev   libsqlite3-dev   libncursesw5-dev   libgdbm-dev   libnss3-dev   liblzma-dev   libffi-dev   tk-dev   libgdbm-compat-dev
+ 1119  pyenv --version
+ 1120  pyenv uninstall 3.12.3
+ 1121  pyenv install 3.12.3
+ 1122  pyenv versions
+ 1123  pyenv local 3.12.3
+ 1124  exec $SHELL
+ 1125  cd ~/LINUX_COURSE/05_Apps/pythonApps
+ 1126  python --version
+ 1127  which python
+ 1128  python -m venv app1_3_12_3
+ 1129  source app1_3_12_3/bin/activate
+ 1130  touch app1.py
+ 1131  code .
+ 1132  code .
+ 1133  source app1_3_12_3/bin/activate
+ 1134  chmod +x app1.py
+ 1135  python3 app1.py
+ 1136  pip install camelcase
+ 1137  python3 app1.py
+ 1138  python3 app1.py > output1.txt
+ 1139  python3 app2.py
+ 1140  pip install matplotlib
+ 1141  python3 app2.py
+ 1142  cd FACEDETECT/
+ 1143  chmod +x run_pyenv_app.sh
+ 1144  ./run_pyenv_app.sh 3.11.9 facedetect.py requirements.txt env_FD_3_12_3  --image img.jpeg  --cascade haarcascade_frontalface_default.xml  --out out.jpg  --scale 1.2  --neighbors 5
+ 1145  sudo apt update
+ 1146  sudo apt install -y build-essential curl git libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev libffi-dev liblzma-dev
+ 1147  curl https://pyenv.run | bash
+ 1148  ls ~/.pyenv
+ 1149  nano ~/.bashrc
+ 1150  source ~/.bashrc
+ 1151  which pyenv
+ 1152  pyenv --version
+ 1153  ./run_pyenv_app.sh 3.11.9 facedetect.py requirements.txt env_FD_3_12_3   --image img.jpeg   --cascade haarcascade_frontalface_default.xml   --out out.jpg   --scale 1.2   --neighbors 5
+ 1154  ./run_pyenv_app.sh 3.11.9 facedetect.py requirements.txt env_FD_3_12_3   --image imgages.jpg   --cascade haarcascade_frontalface_default.xml   --out out.jpg   --scale 1.2   --neighbors 5
+ 1155  ./run_pyenv_app.sh 3.11.9 facedetect.py requirements.txt env_FD_3_12_3   --image images.jpg   --cascade haarcascade_frontalface_default.xml   --out out.jpg   --scale 1.2   --neighbors 5
+ 1156  ./run_pyenv_app.sh 3.11.9 facedetect.py requirements.txt env_FD_3_12_3   --image img.jpeg   --cascade haarcascade_frontalface_default.xml   --out out.jpg   --scale 1.2   --neighbors 5
+ 1157  ./run_pyenv_app.sh 3.11.9 facedetect.py requirements.txt env_FD_3_12_3   --image images.jpg   --cascade haarcascade_frontalface_default.xml   --out out.jpg   --scale 1.2   --neighbors 5
+ 1158  cd ..
+ 1159  mkdir CPP
+ 1160  cd CPP/
+ 1161  chmod +x ./cpp.sh
+ 1162  ./cpp.sh
+ 1163  ./cpp1.sh
+ 1164  chmod +x animator.sh
+ 1165  ./animator.sh
+ 1166  ./animator.sh "generate a bouncing ball"
+ 1167  sudo apt update
+ 1168  sudo apt install jq
+ 1169  ./animator.sh "generate a bouncing ball"
+ 1170  ./animator.sh "Create Ping Pong 2 players"
+ 1171  cd ..
+ 1172  mkdir 06_Apps2
+ 1173  cd 06_Apps2/
+ 1174  code .
+ 1175  cd repo_01/
+ 1176  touch 1.txt
+ 1177  touch 2.txt
+ 1178  touch {3..6}.txt
+ 1179  git add .
+ 1180  git status
+ 1181  git commit -m "6 txt files added"
+ 1182  rm -r 6.txt
+ 1183  echo "11111111111111111" >> 1.txt
+ 1184  git status
+ 1185  git commit -am "6.txt deleted + 1.txt updated"
+ 1186  git log
+ 1187  git add 6.txt
+ 1188  git log --oneline
+ 1189  touch py_{1..8}.py
+ 1190  git add .
+ 1191  git commit -m "python files added"
+ 1192  git checkout master
+ 1193  git checkout BR_01
+ 1194  ls ~.ssh
+ 1195  ls ~/.ssh
+ 1196  mkdir -p ~/.shh
+ 1197  chmond 700 ~./ssh
+ 1198  chmod 700 ~/.ssh
+ 1199  mkdir -p ~/.ssh
+ 1200  chmod 700 ~/.ssh
+ 1201  ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -C "eliran17eli@gmail.com"
+ 1202  eval "$(ssh-agent -s)"
+ 1203  ssh-add ~/.ssh/id_ed25519
+ 1204  ssh-add -l
+ 1205  cat ~/.ssh/id_ed25519.pub
+ 1206  ssh -T git@github.com
+ 1207  cd ..
+ 1208  mkdir repo_02
+ 1209  cd repo_0
+ 1210  cd repo_02
+ 1211  echo "# WSLGitLab" >> README.md
+ 1212  git init
+ 1213  git add README.md
+ 1214  git commit -m "first commit"
+ 1215  git branch -M main
+ 1216  git remote add origin git@github.com:eliran17e/WSLGitLab.git
+ 1217  git push -u origin main
+ 1218  git add .
+ 1219  git commit -m "test py file"
+ 1220  git push
+ 1221  git add .
+ 1222  git commit -m "modifed py file"
+ 1223  git push
+ 1224  code .
+ 1225  cd ..
+ 1226  cd CLONEREPO/
+ 1227  git clone git@github.com:eliran17e/WSLGitLab.git
+ 1228  git branch
+ 1229  ls
+ 1230  cd WSLGitLab/
+ 1231  git branch
+ 1232  git add .
+ 1233  git commit -m "changed"
+ 1234  git push
+ 1235  git checkout -b "br1"
+ 1236  touch py2.py
+ 1237  git commit -am "py2.py added"
+ 1238  git push
+ 1239  git add .
+ 1240  git commit -m "py2.py added"
+ 1241  git push --set-upstream origin br1
+ 1242  cd ..
+ 1243  code .
+ 1244  git --version
+ 1245  ls
+ 1246  cd LINUX_COURSE/
+ 1247  ls
+ 1248  git config --global user.name Eliran
+ 1249  git config --global user.email eliran17eli@gmail.com
+ 1250  git config --list
+ 1251  git config --global user.name Eliran Elisha
+ 1252  git config --list
+ 1253  mkdir 07_git
+ 1254  mkdir repo_01
+ 1255  cd repo_01/
+ 1256  cd ..
+ 1257  mv repo_01 07_git
+ 1258  ls
+ 1259  cd 07_git/
+ 1260  ls
+ 1261  cd repo_01/
+ 1262  git init
+ 1263  cd ..
+ 1264  code .
+ 1265  ls -l ~/.ssh
+ 1266  docker pull hello-world:nanoserver-ltsc2025
+ 1267  docker run hello-world
+ 1268  cd ..
+ 1269  ls
+ 1270  cd 08_Docker/
+ 1271  ls
+ 1272  docker run hello-world
+ 1273  code .
+ 1274  cd LINUX_COURSE/
+ 1275  ls
+ 1276  docker --version
+ 1277  docker info
+ 1278  ls
+ 1279  mkdir 08_Docker
+ 1280  cd 08_Docker/
+ 1281  code .
+ 1282  code .
+ 1283  sudo docker pull alpine
+ 1284  sudo docker run -i -t --name ALPINE_ENVI alpine
+ 1285  docker run -i -t --name ALPINE_ENVI alpine
+ 1286  cat /etc/os-release
+ 1287  docker run -i APINE_ENVI
+ 1288  docker run -i -t --name ALPINE_ENVI alpine
+ 1289  docker run -i ALPINE_ENVI
+ 1290  docker run  ALPINE_ENVI
+ 1291  docker ps -a
+ 1292  docker attach ALPINE_ENVI
+ 1293  docker ps -a
+ 1294  docker start -ai ALPINE_ENVI
+ 1295  docker stop node
+ 1296  history
+ 1297  docker stop node_env_app
+ 1298  ךד
+ 1299  ls
+ 1300  mkdir 02_pythonApp
+ 1301  mkdir 01_Node
+ 1302  mv index.js --name 01_Node
+ 1303  mv index.js 01_Node
+ 1304  mv --name 01__Node
+ 1305  cd 02_pythonApp/
+ 1306  docker run --rm -v "$(pwd):/app -w /app python:3.11 bash -c "pip install matplotlib && python plot_get.py"
+ 1307  ls
+ 1308  docker run --rm -v "$(pwd):/app -w /app python:3.11 bash -c "pip install matplotlib && python plot_gen.py"
+ 1309  docker run --rm -v "$(pwd):/app" -w /app python:3.11 bash -c "pip install matplotlib && python plot_gen.py"
+ 1310  docker run --rm   -v "$(pwd):/app" -w /app   python:3.11 bash -lc "python -m pip install --no-cache-dir matplotlib && python plot_gen.py"
+ 1311  docker build -t plotgenImage .
+ 1312  ls
+ 1313  docker build -t plotgenimage .
+ 1314  docker images
+ 1315  docker run --rm-v "$(pwd)/output:/app/output" 6aab0c1682a5
+ 1316  docker run --rm -v "$(pwd)/output:/app/output" 6aab0c1682a5
+ 1317  cd ..
+ 1318  mkdir 03_DockerParams
+ 1319  cd 03_DockerParams/
+ 1320  clear
+ 1321  docker build -t imageplotparam .
+ 1322  docker run --rm -v "$(pwd)/output:/app/output" imageplotparam
+ 1323  docker run --rm -v "$(pwd)/output:/app/output" imageplotparam 20
+ 1324  cd output/
+ 1325  rm graph.png
+ 1326  cd ..
+ 1327  docker build -t imageplotparam .
+ 1328  docker run --rm -v "$(pwd)/output:/app/output" imageplotparam 20
+ 1329  cd ..
+ 1330  ls
+ 1331  cd projects/
+ 1332  mkdir check_point_project
+ 1333  cd check_point_project/
+ 1334  git clone https://github.com/eliran17e/Secured_Chat.git
+ 1335  ls
+ 1336  cd Secured_Chat/
+ 1337  ls
+ 1338  code .
+ 1339  docker ps
+ 1340  docker run --name ALPINE_ENV2 alpine echo "Linux alpine Container Is Running..."
+ 1341  docker logs ALPINE_ENV2
+ 1342  docker stop ALPINE_ENV1
+ 1343  docker ps -a
+ 1344  docker stop ALPINE_ENVI
+ 1345  docker exec -it ALPINE_ENVI touch test.txt
+ 1346  docker exec -it ALPINE_ENVI ls
+ 1347  docker exec -it ALPINE_ENVI sh
+ 1348  docker stop ALPINE_ENVI
+ 1349  docker pull node
+ 1350  sudo docker run -it node
+ 1351  node --version
+ 1352  docker images
+ 1353  history
+ 1354  docker run -it --rm --name NODE_ENV_APP \
+ 1355  docker run -it --rm > --name NODE_ENV_APP -v ${PWD}:/app -w /app -p 3000:3000 node bash
+ 1356  docker run -it --rm > --name NODE_ENV_APP -v .:/app -w /app -p 3000:3000 node bash
+ 1357  docker run -it --rm > --name NODE_ENV_APP -v ./app -w /app -p 3000:3000 node bash
+ 1358  pwd
+ 1359  docker run -it --rm > --name NODE_ENV_APP -v /home/eliran17/LINUX_COURSE/08_Docker/app -w /app -p 3000:3000 node bash
+ 1360  docker run -it --rm > --name NODE_ENV_APP -v ${PWD}:/app -w /app -p 3000:3000 node bash
+ 1361  docker run -it --rm   --name node_env_app   -v ${PWD}:/app   -w /app   -p 3000:3000   node bash
+ 1362  pyenv shell 3.12.3
+ 1363  docker run -it --name celsius1 celsius-app
+ 1364  docker run -it --name celsius celsius-app
+ 1365  docker run -it --name celsius2 celsius-app
+ 1366  mkdir -p Output
+ 1367  docker ps -a > Output/containers.txt
+ 1368  mkdir -p History
+ 1369  touch History/txt2.history
+ 1370  history > History/txt2.history
